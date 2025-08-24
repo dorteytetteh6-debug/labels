@@ -1,0 +1,21 @@
+<html>
+    <head>
+        <title>website</title>
+    </head>
+    <body>
+      <form>
+        <fieldset>
+            <label>name:</label><input type="text" name=""><br></br>
+            <label>email:</label><input type="text" name=""><br></br>
+            <label>adress:</label><input type="text" name=""><br></br>
+            <label>contact number:</label><input type="password" name=""><br></br>
+            <label>gender:</label><input type="checkbox" name="">female <input type="checkbox" name="">male <input type="checkbox" name=""> other<br></br>
+            <label>city:</label>
+            <section>
+             Accra<input type="button">
+             Delhi<input type="button">
+             London<input type="button">
+            </section>
+      </form>  
+    </body>
+</html>
